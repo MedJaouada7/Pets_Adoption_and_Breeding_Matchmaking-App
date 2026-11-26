@@ -2,7 +2,7 @@
 
 This document contains **a general description** of the app "Pawfect Match", a mobile application that I conceptualized and implemented. You will also find **UML diagrams** of the app, **the frameworks and tools** used for its implementation, a description of its **software architecture**, and finally **a video demo** showcasing all of its features.
 
-The code and commit history of the app are in another private repository. Contact me if you would like access.
+### The code and commit history of the app are in another private repository. Contact me if you would like access.
 
 ## General description
 
